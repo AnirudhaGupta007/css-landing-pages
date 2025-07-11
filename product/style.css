@@ -64,3 +64,36 @@ nav {
     border-radius: 20px;
     font-weight: 600;
 }
+
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.8rem;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: transform 0.2s, background 0.3s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn-primary {
+    background: #00d4ff;
+    color: #0f0f23;
+}
+
+.btn-primary:hover {
+    background: #00b8d9;
+}
+
+.btn-outline {
+    border: 2px solid #00d4ff;
+    color: #00d4ff;
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: rgba(0, 212, 255, 0.1);
+}
