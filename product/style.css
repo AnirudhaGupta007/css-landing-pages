@@ -176,3 +176,41 @@ nav {
     font-size: 0.9rem;
     line-height: 1.5;
 }
+
+.specs {
+    padding: 5rem 10%;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.specs h2 {
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.specs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.spec {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.spec-label {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.spec-value {
+    color: #fff;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
