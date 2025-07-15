@@ -296,3 +296,26 @@ footer {
     color: #666;
     font-size: 0.85rem;
 }
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .plan-featured {
+        transform: scale(1);
+    }
+
+    .features, .specs, .pricing {
+        padding: 3rem 5%;
+    }
+}
