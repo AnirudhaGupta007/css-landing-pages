@@ -35,3 +35,24 @@ nav ul a {
 nav ul a:hover {
     color: #ff6b35;
 }
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem 5%;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: #fff;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #888;
+    max-width: 450px;
+}
