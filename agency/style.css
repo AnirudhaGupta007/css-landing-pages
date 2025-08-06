@@ -3,3 +3,35 @@ body { font-family:'Inter',sans-serif; background:#0a0a0a; color:#e0e0e0; }
 a { text-decoration:none; color:inherit; }
 ul { list-style:none; }
 .ac { color:#ff6b35; }
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    position: sticky;
+    top: 0;
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 10;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul a {
+    color: #999;
+    transition: color 0.3s;
+    font-size: 0.95rem;
+}
+
+nav ul a:hover {
+    color: #ff6b35;
+}
