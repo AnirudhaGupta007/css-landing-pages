@@ -96,3 +96,42 @@ nav ul a:hover {
     font-size: 0.9rem;
     line-height: 1.5;
 }
+
+.contact-section {
+    padding: 5rem 10%;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.contact-section p {
+    color: #888;
+    margin-bottom: 2rem;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background: #ff6b35;
+    color: #fff;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.contact-btn:hover {
+    transform: scale(1.05);
+    background: #e55a2b;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: #555;
+    border-top: 1px solid #222;
+    font-size: 0.85rem;
+}
