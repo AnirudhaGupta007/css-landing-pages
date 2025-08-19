@@ -11,3 +11,12 @@ A collection of responsive landing pages built to practice advanced CSS.
 - HTML5
 - CSS3 (Flexbox, Grid, Animations, Transitions)
 - Google Fonts
+
+## Structure
+```
+product/      - Smart watch product page
+app-landing/  - Productivity app download page
+agency/       - Digital agency dark theme page
+```
+
+Each page is self-contained with its own HTML and CSS.
