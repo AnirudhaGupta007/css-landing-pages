@@ -83,6 +83,7 @@ nav ul a:hover {
 .service:hover {
     border-color: #ff6b35;
     transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(255, 107, 53, 0.1);
 }
 
 .service h3 {
