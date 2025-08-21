@@ -143,3 +143,8 @@ footer {
     nav ul { display: none; }
     .services, .contact-section { padding: 3rem 5%; }
 }
+
+@media (max-width: 480px) {
+    .hero { padding: 2rem 4%; }
+    .hero h1 { font-size: 2rem; }
+}
