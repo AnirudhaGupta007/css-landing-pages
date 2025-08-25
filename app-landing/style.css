@@ -37,6 +37,7 @@ nav {
 }
 
 .dl-btn.outline {
+    margin-left: 0;
     background: transparent;
     border: 2px solid #fff;
     color: #fff;
